@@ -1,0 +1,5 @@
+# Libraries and the page template, so that GitHub counts only the code of this project
+"Source Code/TicketBooking/js/**" linguist-vendored
+"Source Code/TicketBooking/css/**" linguist-vendored
+"Source Code/TicketBooking/assets/**" linguist-vendored
+*.php linguist-language=PHP
